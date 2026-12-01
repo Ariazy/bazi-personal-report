@@ -38,9 +38,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Ariazy/-.git"
+    "url": "git+https://github.com/Ariazy/bazi-personal-report.git"
   },
-  "homepage": "https://github.com/Ariazy/-",
+  "homepage": "https://github.com/Ariazy/bazi-personal-report",
   "engines": {
     "dsh": ">=0.2.1"
   }

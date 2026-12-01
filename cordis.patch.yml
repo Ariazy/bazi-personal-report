@@ -1,0 +1,5 @@
+# dsh-bazi-report：把报告能力插进 Harness
+- insert:
+    - id: bazi-report
+      name: '@local/dsh-bazi-report'
+      config: {}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "BaZi chart report",
+    "description": "Build a Four Pillars chart from birth data, write a plain-language report, export PDF, and follow up year by year. The report body is written in the session by the assistant; the plugin never fabricates it from a template.",
+    "detail": "docs/DETAIL.md"
+  }
+}

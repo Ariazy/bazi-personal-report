@@ -1,0 +1,47 @@
+{
+  "name": "dsh-bazi-report",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "八字命盘报告：排盘、白话报告、PDF 导出、逐年追问（DeepSeek Harness 插件）",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "scripts",
+    "prompts",
+    "web",
+    "vendor",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-market",
+    "bazi",
+    "four-pillars",
+    "metaphysics",
+    "pdf"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ariazy/-.git"
+  },
+  "homepage": "https://github.com/Ariazy/-",
+  "engines": {
+    "dsh": ">=0.2.1"
+  }
+}
